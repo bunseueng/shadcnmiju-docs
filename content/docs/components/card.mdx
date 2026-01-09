@@ -1,0 +1,44 @@
+---
+title: Card
+description: Content containers for displaying grouped information
+---
+
+# Card
+
+Content containers for displaying grouped information.
+
+## Variants
+
+### Pricing Card
+
+```bash
+npx shadcn@latest add https://shadcnmiju.vercel.app/r/card/pricing-card.json
+```
+
+### Profile Card
+
+```bash
+npx shadcn@latest add https://shadcnmiju.vercel.app/r/card/profile-card.json
+```
+
+### Feature Card
+
+```bash
+npx shadcn@latest add https://shadcnmiju.vercel.app/r/card/feature-card.json
+```
+
+### Stats Card
+
+```bash
+npx shadcn@latest add https://shadcnmiju.vercel.app/r/card/stats-card.json
+```
+
+## Usage
+
+```tsx
+import { PricingCard } from "@/components/pricing-card"
+
+export default function Page() {
+  return <PricingCard title="Pro" price="$29" features={["Feature 1", "Feature 2"]} />
+}
+```

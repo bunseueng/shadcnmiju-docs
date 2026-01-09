@@ -1,0 +1,121 @@
+---
+title: Installation
+description: Get started with shadcnmiju components in your project
+---
+
+import { Tab, Tabs } from 'fumadocs-ui/components/tabs'
+
+# Installation
+
+Get started with shadcnmiju components in your project.
+
+## Prerequisites
+
+Before installing shadcnmiju components, make sure you have:
+
+1. A React project (Next.js, Vite, etc.)
+2. [shadcn/ui](https://ui.shadcn.com) installed and configured
+3. Tailwind CSS configured
+
+## Installing Components
+
+There are two ways to install shadcnmiju components:
+
+### Method 1: Direct URL (Recommended)
+
+The simplest way to install components is using the direct URL:
+
+<Tabs items={["pnpm", "npm", "yarn", "bun"]}>
+  <Tab value="pnpm">
+    ```bash
+    pnpm dlx shadcn@latest add https://shadcnmiju.vercel.app/r/{category}/{componentName}.json
+    ```
+  </Tab>
+  <Tab value="npm">
+    ```bash
+    npx shadcn@latest add https://shadcnmiju.vercel.app/r/{category}/{componentName}.json
+    ```
+  </Tab>
+  <Tab value="yarn">
+    ```bash
+    yarn dlx shadcn@latest add https://shadcnmiju.vercel.app/r/{category}/{componentName}.json
+    ```
+  </Tab>
+  <Tab value="bun">
+    ```bash
+    bunx shadcn@latest add https://shadcnmiju.vercel.app/r/{category}/{componentName}.json
+    ```
+  </Tab>
+</Tabs>
+
+This works immediately without any configuration.
+
+### Method 2: Registry Alias
+
+For shorter commands, configure the shadcnmiju registry in your `components.json`:
+
+```json
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "registries": {
+    "@shadcnmiju": "https://shadcnmiju.vercel.app/r/{name}.json"
+  },
+  "style": "new-york",
+  "rsc": true,
+  "tsx": true,
+  "tailwind": {
+    "config": "tailwind.config.ts",
+    "css": "src/app/globals.css",
+    "baseColor": "neutral",
+    "cssVariables": true
+  },
+  "aliases": {
+    "components": "@/components",
+    "utils": "@/lib/utils"
+  }
+}
+```
+
+Then install components with shorter commands:
+
+<Tabs items={["pnpm", "npm", "yarn", "bun"]}>
+  <Tab value="pnpm">
+    ```bash
+    pnpm dlx shadcn add @shadcnmiju/{category}/{componentName}
+    ```
+  </Tab>
+  <Tab value="npm">
+    ```bash
+    npx shadcn add @shadcnmiju/{category}/{componentName}
+    ```
+  </Tab>
+  <Tab value="yarn">
+    ```bash
+    yarn dlx shadcn add @shadcnmiju/{category}/{componentName}
+    ```
+  </Tab>
+  <Tab value="bun">
+    ```bash
+    bunx shadcn add @shadcnmiju/{category}/{componentName}
+    ```
+  </Tab>
+</Tabs>
+
+## Component Structure
+
+When you install a component, it will be placed in your `components/` directory:
+
+```
+components/
+├── faq-accordion.tsx    # Your installed component
+└── ui/
+    ├── accordion.tsx    # Base shadcn/ui component (auto-installed)
+    └── ...
+```
+
+## Dependencies
+
+Components automatically install their dependencies:
+
+- **Registry dependencies**: Base shadcn/ui components (accordion, button, etc.)
+- **NPM dependencies**: Third-party packages (lucide-react, recharts, etc.)

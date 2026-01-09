@@ -1,0 +1,44 @@
+---
+title: Button
+description: Interactive button components with various styles
+---
+
+# Button
+
+Interactive button components with various styles.
+
+## Variants
+
+### Loading Button
+
+```bash
+npx shadcn@latest add https://shadcnmiju.vercel.app/r/button/loading-button.json
+```
+
+### Gradient Button
+
+```bash
+npx shadcn@latest add https://shadcnmiju.vercel.app/r/button/gradient-button.json
+```
+
+### Icon Button
+
+```bash
+npx shadcn@latest add https://shadcnmiju.vercel.app/r/button/icon-button.json
+```
+
+### Outline Button
+
+```bash
+npx shadcn@latest add https://shadcnmiju.vercel.app/r/button/outline-button.json
+```
+
+## Usage
+
+```tsx
+import { LoadingButton } from "@/components/loading-button"
+
+export default function Page() {
+  return <LoadingButton loading={isLoading}>Submit</LoadingButton>
+}
+```

@@ -1,0 +1,107 @@
+---
+title: Contributing
+description: Learn how to contribute to shadcnmiju
+---
+
+import { Tab, Tabs } from 'fumadocs-ui/components/tabs'
+
+# Contributing
+
+Thank you for your interest in contributing to shadcnmiju! We welcome contributions from the community.
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js 18+
+- pnpm (recommended) or npm/yarn
+
+### Setup
+
+<Tabs items={["pnpm", "npm", "yarn", "bun"]}>
+  <Tab value="pnpm">
+    ```bash
+    # Clone the repository
+    git clone https://github.com/bunseueng/shadcnmiju.git
+    cd shadcnmiju
+
+    # Install dependencies
+    pnpm install
+
+    # Start development server
+    pnpm dev
+    ```
+  </Tab>
+  <Tab value="npm">
+    ```bash
+    # Clone the repository
+    git clone https://github.com/bunseueng/shadcnmiju.git
+    cd shadcnmiju
+
+    # Install dependencies
+    npm install
+
+    # Start development server
+    npm run dev
+    ```
+  </Tab>
+  <Tab value="yarn">
+    ```bash
+    # Clone the repository
+    git clone https://github.com/bunseueng/shadcnmiju.git
+    cd shadcnmiju
+
+    # Install dependencies
+    yarn install
+
+    # Start development server
+    yarn dev
+    ```
+  </Tab>
+  <Tab value="bun">
+    ```bash
+    # Clone the repository
+    git clone https://github.com/bunseueng/shadcnmiju.git
+    cd shadcnmiju
+
+    # Install dependencies
+    bun install
+
+    # Start development server
+    bun dev
+    ```
+  </Tab>
+</Tabs>
+
+## How to Contribute
+
+### Adding a New Component Variant
+
+1. Create your component in the appropriate category folder
+2. Ensure it follows shadcn/ui patterns and conventions
+3. Add the component to the registry
+4. Test the component thoroughly
+5. Submit a pull request
+
+### Component Guidelines
+
+- **Accessibility**: Follow WAI-ARIA guidelines
+- **Styling**: Use Tailwind CSS classes
+- **TypeScript**: Include proper type definitions
+- **Documentation**: Add usage examples
+
+### Pull Request Process
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-component`)
+3. Commit your changes (`git commit -m 'Add amazing component variant'`)
+4. Push to the branch (`git push origin feature/amazing-component`)
+5. Open a Pull Request
+
+## Code of Conduct
+
+Please be respectful and constructive in all interactions. We're building a welcoming community for everyone.
+
+## Questions?
+
+Feel free to open an issue on [GitHub](https://github.com/bunseueng/shadcnmiju/issues) if you have any questions.

@@ -1,0 +1,87 @@
+---
+title: CLI Usage
+description: Install components using the shadcn CLI with different package managers
+---
+
+# CLI Usage
+
+Install components using the shadcn CLI with different package managers.
+
+## Package Managers
+
+shadcnmiju works with all major package managers:
+
+### pnpm
+
+```bash
+pnpm dlx shadcn@latest add https://shadcnmiju.vercel.app/r/accordion/faq-accordion.json
+```
+
+### npm
+
+```bash
+npx shadcn@latest add https://shadcnmiju.vercel.app/r/accordion/faq-accordion.json
+```
+
+### yarn
+
+```bash
+yarn dlx shadcn@latest add https://shadcnmiju.vercel.app/r/accordion/faq-accordion.json
+```
+
+### bun
+
+```bash
+bunx shadcn@latest add https://shadcnmiju.vercel.app/r/accordion/faq-accordion.json
+```
+
+## Using Registry Alias
+
+After configuring the registry, use shorter commands:
+
+```bash
+# pnpm
+pnpm dlx shadcn add @shadcnmiju/accordion/faq-accordion
+
+# npm
+npx shadcn add @shadcnmiju/accordion/faq-accordion
+
+# yarn
+yarn dlx shadcn add @shadcnmiju/accordion/faq-accordion
+
+# bun
+bunx shadcn add @shadcnmiju/accordion/faq-accordion
+```
+
+## Command Structure
+
+The component path follows this structure:
+
+```
+@shadcnmiju/{category}/{component-name}
+```
+
+Examples:
+- `@shadcnmiju/accordion/faq-accordion`
+- `@shadcnmiju/button/loading-button`
+- `@shadcnmiju/card/pricing-card`
+- `@shadcnmiju/carousel/testimonial-carousel`
+
+## Installing Multiple Components
+
+Install multiple components in one command:
+
+```bash
+npx shadcn@latest add \
+  https://shadcnmiju.vercel.app/r/accordion/faq-accordion.json \
+  https://shadcnmiju.vercel.app/r/button/loading-button.json \
+  https://shadcnmiju.vercel.app/r/card/pricing-card.json
+```
+
+## Overwriting Existing Components
+
+If a component already exists, the CLI will ask for confirmation. Use the `--overwrite` flag to skip:
+
+```bash
+npx shadcn@latest add https://shadcnmiju.vercel.app/r/accordion/faq-accordion.json --overwrite
+```

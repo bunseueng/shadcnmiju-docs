@@ -1,0 +1,44 @@
+---
+title: Carousel
+description: Image and content sliders with various animations
+---
+
+# Carousel
+
+Image and content sliders with various animations.
+
+## Variants
+
+### 3D Carousel
+
+```bash
+npx shadcn@latest add https://shadcnmiju.vercel.app/r/carousel/3d-carousel.json
+```
+
+### Testimonial Carousel
+
+```bash
+npx shadcn@latest add https://shadcnmiju.vercel.app/r/carousel/testimonial-carousel.json
+```
+
+### Image Gallery Carousel
+
+```bash
+npx shadcn@latest add https://shadcnmiju.vercel.app/r/carousel/image-gallery-carousel.json
+```
+
+### Auto Scroll Carousel
+
+```bash
+npx shadcn@latest add https://shadcnmiju.vercel.app/r/carousel/auto-scroll-carousel.json
+```
+
+## Usage
+
+```tsx
+import { Carousel3D } from "@/components/3d-carousel"
+
+export default function Page() {
+  return <Carousel3D items={images} />
+}
+```

@@ -1,0 +1,34 @@
+{
+  "name": "shadcnmiju-docs",
+  "version": "1.0.0",
+  "description": "Documentation for shadcnmiju component library",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "keywords": [
+    "shadcn",
+    "ui",
+    "components",
+    "documentation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "fumadocs-core": "^15.8.5",
+    "fumadocs-mdx": "^14.2.4",
+    "fumadocs-ui": "^15.8.5",
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/mdx": "^2.0.13",
+    "@types/node": "25.0.3",
+    "@types/react": "19.2.7",
+    "tailwindcss": "^4.0.0",
+    "typescript": "5.9.3"
+  }
+}

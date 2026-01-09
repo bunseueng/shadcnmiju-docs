@@ -1,0 +1,44 @@
+---
+title: Form
+description: Form layouts and input combinations
+---
+
+# Form
+
+Form layouts and input combinations.
+
+## Variants
+
+### Contact Form
+
+```bash
+npx shadcn@latest add https://shadcnmiju.vercel.app/r/form/contact-form.json
+```
+
+### Login Form
+
+```bash
+npx shadcn@latest add https://shadcnmiju.vercel.app/r/form/login-form.json
+```
+
+### Registration Form
+
+```bash
+npx shadcn@latest add https://shadcnmiju.vercel.app/r/form/registration-form.json
+```
+
+### Newsletter Form
+
+```bash
+npx shadcn@latest add https://shadcnmiju.vercel.app/r/form/newsletter-form.json
+```
+
+## Usage
+
+```tsx
+import { ContactForm } from "@/components/contact-form"
+
+export default function Page() {
+  return <ContactForm onSubmit={handleSubmit} />
+}
+```

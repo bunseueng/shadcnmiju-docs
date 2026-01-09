@@ -1,0 +1,44 @@
+---
+title: Alert
+description: Display important messages and notifications to users
+---
+
+# Alert
+
+Display important messages and notifications to users.
+
+## Variants
+
+### Success Alert
+
+```bash
+npx shadcn@latest add https://shadcnmiju.vercel.app/r/alert/success-alert.json
+```
+
+### Warning Alert
+
+```bash
+npx shadcn@latest add https://shadcnmiju.vercel.app/r/alert/warning-alert.json
+```
+
+### Error Alert
+
+```bash
+npx shadcn@latest add https://shadcnmiju.vercel.app/r/alert/error-alert.json
+```
+
+### Info Alert
+
+```bash
+npx shadcn@latest add https://shadcnmiju.vercel.app/r/alert/info-alert.json
+```
+
+## Usage
+
+```tsx
+import { SuccessAlert } from "@/components/success-alert"
+
+export default function Page() {
+  return <SuccessAlert title="Success!" description="Your changes have been saved." />
+}
+```

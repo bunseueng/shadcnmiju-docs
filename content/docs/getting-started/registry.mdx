@@ -1,0 +1,102 @@
+---
+title: Registry Setup
+description: Configure the shadcnmiju registry for shorter CLI commands
+---
+
+# Registry Setup
+
+Configure the shadcnmiju registry for shorter CLI commands.
+
+## What is a Registry?
+
+A registry is a URL pattern that the shadcn CLI uses to fetch component definitions. By configuring a custom registry, you can use shorter, more memorable commands.
+
+## Configuration
+
+Add the shadcnmiju registry to your `components.json` file:
+
+```json
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "registries": {
+    "@shadcnmiju": "https://shadcnmiju.vercel.app/r/{name}.json"
+  },
+  "style": "new-york",
+  "rsc": true,
+  "tsx": true,
+  "tailwind": {
+    "config": "tailwind.config.ts",
+    "css": "src/app/globals.css",
+    "baseColor": "neutral",
+    "cssVariables": true
+  },
+  "aliases": {
+    "components": "@/components",
+    "utils": "@/lib/utils"
+  }
+}
+```
+
+## How It Works
+
+When you run:
+
+```bash
+npx shadcn add @shadcnmiju/accordion/faq-accordion
+```
+
+The CLI:
+
+1. Recognizes the `@shadcnmiju` prefix
+2. Looks up the registry URL pattern
+3. Replaces `{name}` with `accordion/faq-accordion`
+4. Fetches from `https://shadcnmiju.vercel.app/r/accordion/faq-accordion.json`
+
+## Registry URL Pattern
+
+The registry uses this URL pattern:
+
+```
+https://shadcnmiju.vercel.app/r/{name}.json
+```
+
+Where `{name}` is replaced with the component path (e.g., `accordion/faq-accordion`).
+
+## Multiple Registries
+
+You can configure multiple registries:
+
+```json
+{
+  "registries": {
+    "@shadcnmiju": "https://shadcnmiju.vercel.app/r/{name}.json",
+    "@other-lib": "https://other-lib.com/registry/{name}.json"
+  }
+}
+```
+
+## Verifying Configuration
+
+Test your configuration by running:
+
+```bash
+npx shadcn add @shadcnmiju/button/loading-button
+```
+
+If configured correctly, the component will be installed to your `components/` directory.
+
+## Troubleshooting
+
+### Registry not found
+
+Make sure:
+1. The `registries` key exists in your `components.json`
+2. The registry name starts with `@`
+3. The URL pattern includes `{name}`
+
+### Failed to fetch component
+
+Check that:
+1. You have internet connectivity
+2. The component path is correct (e.g., `accordion/faq-accordion`, not just `faq-accordion`)
+3. The component exists in the registry

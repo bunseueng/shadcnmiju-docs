@@ -1,0 +1,74 @@
+---
+title: Accordion
+description: Collapsible content sections with smooth animations
+---
+
+# Accordion
+
+Collapsible content sections with smooth animations.
+
+## Variants
+
+### FAQ Accordion
+
+A frequently asked questions style accordion.
+
+```bash
+npx shadcn@latest add https://shadcnmiju.vercel.app/r/accordion/faq-accordion.json
+```
+
+### Bordered Accordion
+
+Accordion with visible borders around each item.
+
+```bash
+npx shadcn@latest add https://shadcnmiju.vercel.app/r/accordion/bordered-accordion.json
+```
+
+### Gradient Accordion
+
+Accordion with gradient backgrounds on headers.
+
+```bash
+npx shadcn@latest add https://shadcnmiju.vercel.app/r/accordion/gradient-accordion.json
+```
+
+### Icon Accordion
+
+Accordion items with custom icons.
+
+```bash
+npx shadcn@latest add https://shadcnmiju.vercel.app/r/accordion/icon-accordion.json
+```
+
+### Code Docs Accordion
+
+Accordion styled for documentation with code examples.
+
+```bash
+npx shadcn@latest add https://shadcnmiju.vercel.app/r/accordion/code-docs-accordion.json
+```
+
+### Multi Section Accordion
+
+Accordion that allows multiple sections open simultaneously.
+
+```bash
+npx shadcn@latest add https://shadcnmiju.vercel.app/r/accordion/multi-section-accordion.json
+```
+
+## Usage
+
+After installing, import and use the component:
+
+```tsx
+import { FaqAccordion } from "@/components/faq-accordion"
+
+export default function Page() {
+  return <FaqAccordion />
+}
+```
+
+## Dependencies
+
+All accordion variants require the base `accordion` component from shadcn/ui, which is automatically installed.

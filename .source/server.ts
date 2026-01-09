@@ -1,0 +1,26 @@
+// @ts-nocheck
+import { default as __fd_glob_13 } from "../content/docs/meta.json?collection=meta"
+import * as __fd_glob_12 from "../content/docs/getting-started/registry.mdx?collection=docs"
+import * as __fd_glob_11 from "../content/docs/getting-started/installation.mdx?collection=docs"
+import * as __fd_glob_10 from "../content/docs/getting-started/cli.mdx?collection=docs"
+import * as __fd_glob_9 from "../content/docs/components/index.mdx?collection=docs"
+import * as __fd_glob_8 from "../content/docs/components/form.mdx?collection=docs"
+import * as __fd_glob_7 from "../content/docs/components/carousel.mdx?collection=docs"
+import * as __fd_glob_6 from "../content/docs/components/card.mdx?collection=docs"
+import * as __fd_glob_5 from "../content/docs/components/button.mdx?collection=docs"
+import * as __fd_glob_4 from "../content/docs/components/alert.mdx?collection=docs"
+import * as __fd_glob_3 from "../content/docs/components/accordion.mdx?collection=docs"
+import * as __fd_glob_2 from "../content/docs/theming.mdx?collection=docs"
+import * as __fd_glob_1 from "../content/docs/index.mdx?collection=docs"
+import * as __fd_glob_0 from "../content/docs/contributing.mdx?collection=docs"
+import { server } from 'fumadocs-mdx/runtime/server';
+import type * as Config from '../source.config';
+
+const create = server<typeof Config, import("fumadocs-mdx/runtime/types").InternalTypeConfig & {
+  DocData: {
+  }
+}>({"doc":{"passthroughs":["extractedReferences"]}});
+
+export const docs = await create.doc("docs", "content/docs", {"contributing.mdx": __fd_glob_0, "index.mdx": __fd_glob_1, "theming.mdx": __fd_glob_2, "components/accordion.mdx": __fd_glob_3, "components/alert.mdx": __fd_glob_4, "components/button.mdx": __fd_glob_5, "components/card.mdx": __fd_glob_6, "components/carousel.mdx": __fd_glob_7, "components/form.mdx": __fd_glob_8, "components/index.mdx": __fd_glob_9, "getting-started/cli.mdx": __fd_glob_10, "getting-started/installation.mdx": __fd_glob_11, "getting-started/registry.mdx": __fd_glob_12, });
+
+export const meta = await create.meta("meta", "content/docs", {"meta.json": __fd_glob_13, });
